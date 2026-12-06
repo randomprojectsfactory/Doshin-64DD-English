@@ -1,10 +1,12 @@
 # Doshin the Giant — 64DD English
 
-**v1.0-RC1 · Release candidate Patch · Nintendo 64DD disk image (.ndd) not provided**
+**v1.0 · Full release patch · Nintendo 64DD disk image (.ndd) not provided**
 
 An English localisation of **Kyojin no Doshin** for Nintendo 64DD, using Nintendo’s official European GameCube wording wherever a suitable counterpart exists, with new English for the original game’s additional material.
 
-♥️[Download RC1](https://github.com/randomprojectsfactory/Doshin-64DD-English/releases/tag/v1.0-RC1) · ⭐️[Instruction booklet (PDF)](https://github.com/randomprojectsfactory/Doshin-64DD-English/releases/download/v1.0-RC1/Doshin_64DD_English_Instruction_Booklet_v1.0.pdf) · ⭐️[Controls booklet (PDF)](https://github.com/randomprojectsfactory/Doshin-64DD-English/releases/download/v1.0-RC1/Doshin_64DD_English_Controls_Booklet_v1.0.pdf) · ⭐️[Strategy guide (PDF, 327 MB)](https://github.com/randomprojectsfactory/Doshin-64DD-English/releases/download/v1.0-RC1/Doshin_Guide_English_Reading_Edition_v1.0.pdf) (Thanks Iris, Tea and Coddie for the editing!) · [Translation notes](TRANSLATION_NOTES.md) · [Testing and known limits](docs/TESTING.md) · 🫠 [Report a problem](https://github.com/randomprojectsfactory/Doshin-64DD-English/issues/new/choose) 
+**Already playing RC1?** Keep your current disk image and progress. The v1.0 patch is byte-for-byte identical, so no update is needed.
+
+♥️[Download v1.0](https://github.com/randomprojectsfactory/Doshin-64DD-English/releases/tag/v1.0-RC1) · ⭐️[Instruction booklet (PDF)](https://github.com/randomprojectsfactory/Doshin-64DD-English/releases/download/v1.0-RC1/Doshin_64DD_English_Instruction_Booklet_v1.0.pdf) · ⭐️[Controls booklet (PDF)](https://github.com/randomprojectsfactory/Doshin-64DD-English/releases/download/v1.0-RC1/Doshin_64DD_English_Controls_Booklet_v1.0.pdf) · ⭐️[Strategy guide (PDF, 327 MB)](https://github.com/randomprojectsfactory/Doshin-64DD-English/releases/download/v1.0-RC1/Doshin_Guide_English_Reading_Edition_v1.0.pdf) (Thanks Iris, Tea and Coddie for the editing!) · [Translation notes](TRANSLATION_NOTES.md) · [Testing and known limits](docs/TESTING.md) · 🫠 [Report a problem](https://github.com/randomprojectsfactory/Doshin-64DD-English/issues/new/choose) 
 
 ## What it covers
 
@@ -14,7 +16,7 @@ An English localisation of **Kyojin no Doshin** for Nintendo 64DD, using Nintend
 - Readable English layout, additional dialogue pages, centred female captions and preserved hearts, skulls, arrows and controller pictograms.
 - Original Japanese audio. This is a subtitle/text patch, not an English dub.
 
-The script ledger contains **734 entries**; UI and graphical text are additional. Some original Japanese artwork, including the title logo, remains. Rare states and debug-menu coverage are not exhaustively verified. This is an RC, not a guarantee that will work on every possible emulation core and flashcard.
+The script ledger contains **734 entries**; UI and graphical text are additional. Some original Japanese artwork, including the title logo, remains. Rare states and debug-menu coverage are not exhaustively verified.
 
 ## Tested hardware
 
@@ -24,7 +26,7 @@ RC1 is byte-identical to clean Test10; only the distribution name and documentat
 
 **MiSTer FPGA:** supported in initial hardware testing on 17 November 2026 with `N64_20260726.rbf` (the latest official N64/64DD core release at installation), NTSC PIF and Japanese retail 64DD IPL v1.2. The project owner reports that RC1 boots and the UI, subtitles and text display without issues. Save/power-cycle/reload and full monument progression remain to be confirmed on MiSTer.
 
-**Testing requested:** standalone emulators and cores, **SummerCart64**, and further MiSTer coverage. Standalone emulators and SummerCart64 remain unverified. Please report the exact hardware/core/emulator version, firmware, BIOS/IPL setup, renderer, boot/save/reload results and any text or subtitle problems. See [the test checklist](docs/TESTING.md).
+Community testers report successful play on **SummerCart64** and **Analogue 3D**. No issues have been reported to the maintainer by software emulator users so far. Further compatibility reports are welcome. Please report the exact hardware/core/emulator version, firmware, BIOS/IPL setup, renderer, boot/save/reload results and any text or subtitle problems. See [the test checklist](docs/TESTING.md).
 
 ## How to patch
 
