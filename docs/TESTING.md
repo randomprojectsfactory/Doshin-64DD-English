@@ -1,4 +1,6 @@
-# RC1 testing and known limits
+# v1.0 testing and known limits
+
+The v1.0 patch and resulting game image are identical to RC1. Players already using RC1 can keep their current image and progress.
 
 ## Evidence
 
@@ -10,9 +12,10 @@
 | IPL text scan | 90 candidate byte strings: 2 binary false positives, 76 old diary tails after replacement tokens, 12 superseded pool tails. Known references/replacements checked; these are not 90 visible untranslated strings. |
 | Audio preservation | First three sections of all 335 banks identical to original. |
 | Clean patch round trip | Expected RC1 output hash reproduced; original clean save partition retained. |
-| Standalone emulators / cores | Full-game compatibility unverified; reports requested. |
+| Standalone emulators / cores | No issues reported to the maintainer so far. Emulator names, versions and extent of play were not supplied. |
 | MiSTer FPGA / N64 core with 64DD support | Supported in initial hardware testing (17 November 2026): project owner reports RC1 boots and the UI, subtitles and text display without issues. Tested core: `N64_20260726.rbf` (latest official release at installation), NTSC PIF and Japanese retail IPL v1.2. Save/power-cycle/reload and full monument progression are not yet confirmed on MiSTer. |
-| SummerCart64 | Unverified; reports requested. |
+| SummerCart64 | Community tester reports successful play. Firmware and extent of play were not recorded. |
+| Analogue 3D (FPGA console) | Community tester reports successful play. OS version and extent of play were not recorded. |
 | Original 64DD drive | Untested. |
 
 ## Useful test cases
